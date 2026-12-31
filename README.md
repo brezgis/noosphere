@@ -1,3 +1,5 @@
+<div align="center">
+
 # Noosphere
 
 Noosphere is a personal feed with one reader. Twenty-one small Python programs each post a card on their own schedule, such as
@@ -5,7 +7,9 @@ the weather, a line of Wittgenstein, a language, a painting or a song, and the p
 
 **Read today's at [noosphere.brezgis.com](https://noosphere.brezgis.com).**
 
-![Scrolling down a day of the feed, past a recipe, an untranslatable word and a sentence in Polish](docs/demo.webp)
+<img src="docs/demo.webp" alt="Scrolling down a day of the feed, past a recipe, an untranslatable word and a sentence in Polish" width="100%">
+
+</div>
 
 It is named after [Vernadsky's concept](https://en.wikipedia.org/wiki/Noosphere) of the sphere of human thought. The bones come
 from a 2013 Tumblr dashboard, with one column, seven kinds of post, and tags. Because every stream posts at a fixed hour, the
@@ -46,10 +50,24 @@ A daily **echo** also brings back one older card.
 On the page, `J` and `K` move between posts, `L` keeps one, and `/` opens search. You can filter by stream, tag or kind of post,
 and the colours follow the sun unless you pin the day or the night palette.
 
-| | |
-|---|---|
-| ![Switching the page from night to day and back](docs/light.webp) | ![Scrolling through the archive, one tile for each post](docs/archive.webp) |
-| The page has a night palette and a day palette. | The archive keeps the last 500 posts. |
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+<img src="docs/light.webp" alt="Switching the page from night to day and back" width="100%">
+
+The page has a night palette and a day palette.
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<img src="docs/archive.webp" alt="Scrolling through the archive, one tile for each post" width="100%">
+
+The archive keeps the last 500 posts.
+
+</td>
+</tr>
+</table>
 
 ## Run it
 
